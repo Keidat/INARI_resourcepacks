@@ -7,13 +7,13 @@
 <link rel="stylesheet" href="style.css"><script src="pack.js" defer></script>
 </head>
 <body>
-<header><a class="wordmark" href="./">INARI <span>/ KUNAI</span></a><span class="release">RESOURCE PACK · 0.5.0</span></header>
+<header><a class="wordmark" href="./">INARI <span>/ KUNAI</span></a><span class="release">RESOURCE PACK · 0.5.1</span></header>
 <main>
 <section class="hero">
  <div class="intro"><p class="eyebrow">은빛 칼날, 붉은 표식.</p><h1>손끝에서 시작되는<br><em>이즈나의 쿠나이.</em></h1>
  <p class="lead">플러그인의 철 검 외형을 쿠나이로 바꾸세요.<br>리소스팩은 선택 사항입니다. 적용하지 않아도 플레이할 수 있습니다.</p>
- <div class="actions"><a class="primary" href="inari-kunai-0.5.0.zip" download>리소스팩 다운로드 <span>↗</span></a><a class="secondary" href="#setup">서버에 연결하기 ↓</a></div>
- <p><a class="secondary" href="model.html">입체 모델 돌려보기 ↗</a> · <a href="inari-kunai-3d.bbmodel" download>Blockbench 모델 다운로드</a></p><div class="tags"><span>Minecraft Java 26.3</span><span>Inari 0.5.0</span><span>선택 적용</span></div>
+ <div class="actions"><a class="primary" href="inari-kunai-0.5.1.zip" download>리소스팩 다운로드 <span>↗</span></a><a class="secondary" href="#setup">서버에 연결하기 ↓</a></div>
+ <p><a class="secondary" href="model.html">입체 모델 돌려보기 ↗</a> · <a href="inari-kunai-3d.bbmodel" download>Blockbench 모델 다운로드</a></p><div class="tags"><span>Minecraft Java 26.3</span><span>Inari 0.5.1</span><span>선택 적용</span></div>
  </div>
  <div class="art"><div class="ring ring-one"></div><div class="ring ring-two"></div><img src="assets/kunai.png" alt="은색 칼날과 붉은 장식, 검정·금색 손잡이, 금색 고리로 재현한 쿠나이"><div class="art-caption"><span>01 / KUNAI</span><span>SILVER · CRIMSON · GOLD</span></div></div>
 </section>
@@ -21,7 +21,7 @@
 <section id="setup" class="setup">
  <div class="section-head"><div><p class="eyebrow">FOR SERVER OWNERS</p><h2>복사해서, 연결하세요.</h2></div><p>GitHub Pages 게시 후 이 페이지를 여세요.<br>현재 페이지의 주소로 다운로드 URL을 구성합니다.</p></div>
  <div class="notice" id="notice" hidden></div>
- <ol class="steps"><li><b>플러그인 교체</b><span>서버를 종료하고 Inari 0.5.0 JAR로 교체한 뒤 시작합니다.</span></li><li><b>설정 붙여넣기</b><span><code>plugins/Inari/config.yml</code>의 <code>resource-pack</code> 항목을 아래 내용으로 교체합니다.</span></li><li><b>설정 다시 읽기</b><span><code>/inari reload</code>를 실행합니다. 다음 접속부터 적용 여부를 안내합니다.</span></li></ol>
+ <ol class="steps"><li><b>플러그인 교체</b><span>서버를 종료하고 Inari 0.5.1 JAR로 교체한 뒤 시작합니다.</span></li><li><b>설정 붙여넣기</b><span><code>plugins/Inari/config.yml</code>의 <code>resource-pack</code> 항목을 아래 내용으로 교체합니다.</span></li><li><b>설정 다시 읽기</b><span><code>/inari reload</code>를 실행합니다. 다음 접속부터 적용 여부를 안내합니다.</span></li></ol>
  <div class="config"><div class="code-header"><span>config.yml · resource-pack</span><button data-copy="config">설정 복사</button></div><pre id="config">설정을 준비하고 있습니다…</pre></div>
  <div class="fields"><div><label for="pack-url">리소스팩 직접 다운로드 URL</label><div class="input-row"><input id="pack-url" readonly><button data-copy="pack-url">주소 복사</button></div></div><div><label for="sha1">SHA-1 · 파일 검증값</label><div class="input-row"><input id="sha1" readonly><button data-copy="sha1">해시 복사</button></div></div></div>
  <p class="hint">서버의 <code>server.properties</code>에서 <code>require-resource-pack=false</code>를 유지하세요. 이 팩을 <code>resource-pack</code>에도 중복 등록할 필요는 없습니다. 다른 서버 팩이 같은 아이템 모델을 덮어쓰면 우선순위를 확인하세요.</p>
