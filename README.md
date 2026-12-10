@@ -7,7 +7,7 @@
 3. 업로드한 브랜치(보통 main), 폴더 /(root) → Save.
 4. 배포 완료 후 Pages의 Visit site로 접속.
 5. 페이지에서 「설정 복사」를 누르고 plugins/Inari/config.yml의 resource-pack 블록을 교체.
-6. Inari 0.5.1으로 서버를 시작하고 /inari reload 실행.
+6. Inari 0.5.2으로 서버를 시작하고 /inari reload 실행.
 
 `server.properties`의 `require-resource-pack=false`를 유지하세요. 플러그인이 선택형 팩을 안내합니다. 플레이어가 거부해도 접속이 유지됩니다.
 
