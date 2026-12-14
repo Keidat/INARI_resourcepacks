@@ -9,7 +9,7 @@ try {
  const data=await(await fetch('assets/kunai-geometry.json')).json();
  const groups=new Map();for(const e of data){const list=groups.get(e.color)||[];list.push(e);groups.set(e.color,list);}
  const box=new THREE.BoxGeometry(1,1,1),dummy=new THREE.Object3D();
- for(const [color,es] of groups){const mesh=new THREE.InstancedMesh(box,new THREE.MeshStandardMaterial({color,metalness:.35,roughness:.55}),es.length);es.forEach((e,i)=>{dummy.position.set((e.from[0]+e.to[0])/2-8,(e.from[1]+e.to[1])/2,(e.from[2]+e.to[2])/2-8);dummy.scale.set(e.to[0]-e.from[0],e.to[1]-e.from[1],e.to[2]-e.from[2]);dummy.updateMatrix();mesh.setMatrixAt(i,dummy.matrix);});scene.add(mesh);}
+ for(const [color,es] of groups){const mesh=new THREE.InstancedMesh(box,new THREE.MeshStandardMaterial({color,metalness:.35,roughness:.55}),es.length);es.forEach((e,i)=>{dummy.position.set((e.from[0]+e.to[0])/2-8,(e.from[1]+e.to[1])/2,(e.from[2]+e.to[2])/2-8);dummy.rotation.z=(e.angle||0)*Math.PI/180;dummy.position.y-=8;dummy.position.applyQuaternion(dummy.quaternion);dummy.position.y+=8;dummy.scale.set(e.to[0]-e.from[0],e.to[1]-e.from[1],e.to[2]-e.from[2]);dummy.updateMatrix();mesh.setMatrixAt(i,dummy.matrix);});scene.add(mesh);}
  function resize(){renderer.setSize(host.clientWidth,host.clientHeight);camera.aspect=host.clientWidth/host.clientHeight;camera.updateProjectionMatrix();}new ResizeObserver(resize).observe(host);resize();
  for(const [id,pos] of [['front',[0,8.2,34]],['side',[34,8.2,0]],['angle',[13,10,31]]])document.getElementById(id).onclick=()=>{camera.position.set(...pos);controls.target.set(0,8.2,0);controls.update();};
  renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,camera);});window.modelReady=true;
