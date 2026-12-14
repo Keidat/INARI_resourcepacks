@@ -10,7 +10,7 @@ try {
  const display=data.flatMap(e=>{
   if(!e.bands)return [e];
   const w=e.to[0]-8;
-  const x=[8-w,8-w/8,8+w/8,8+w];
+  const x=[8-w,8-w*e.bands,8+w*e.bands,8+w];
   return ['#d2d1d6','#fcfdfd','#aeadb5'].map((color,i)=>({...e,color,from:[x[i],...e.from.slice(1)],to:[x[i+1],...e.to.slice(1)]}));
  });
  const groups=new Map();for(const e of display){const list=groups.get(e.color)||[];list.push(e);groups.set(e.color,list);}
